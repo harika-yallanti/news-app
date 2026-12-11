@@ -347,9 +347,8 @@ body {
 .add-news-btn:hover {
   background: #1d4ed8;
 }
-/* =========================
-   HOME PAGE
-========================= */
+
+   /* HOME PAGE */
 
 .home {
   max-width: 1200px;
@@ -544,9 +543,9 @@ body {
     grid-template-columns: 1fr;
   }
 }
-/* =========================
-   NEWS CARDS
-========================= */
+
+
+   /* NEWS CARDS */
 
 .news-card {
   background: #ffffff;
@@ -678,9 +677,7 @@ body {
   color: #ffffff !important;
 }
 
-/* =========================
-   NEWS DETAILS PAGE
-========================= */
+   /* NEWS DETAILS PAGE */
 
 .details-container {
   max-width: 900px;
@@ -888,9 +885,8 @@ body {
     text-align: center;
   }
 }
-/* =========================
-   FORMS
-========================= */
+
+   /* FORMS */
 
 .form-page {
   max-width: 850px;
@@ -1057,9 +1053,6 @@ body {
     width: 100%;
   }
 }
-/* =========================
-   FOOTER
-========================= */
 
 .footer {
   margin-top: 60px;
@@ -1180,9 +1173,7 @@ body {
   font-weight: 700;
 }
 
-/* =========================
-   LOGIN PAGE
-========================= */
+   /* LOGIN PAGE */
 
 .login-page {
   min-height: calc(100vh - 73px);
@@ -1365,10 +1356,7 @@ body {
   line-height: 1.6;
 }
 
-
-/* =========================
-   RESPONSIVE LOGIN
-========================= */
+   /* RESPONSIVE LOGIN */
 
 @media (max-width: 800px) {
   .login-container {
